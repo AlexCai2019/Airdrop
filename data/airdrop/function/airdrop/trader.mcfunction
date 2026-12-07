@@ -149,7 +149,7 @@ summon wandering_trader ~ ~ ~ \
 				}}}\
 		]\
 	},\
-	equipment: {chest: {id: "iron_chestplate", components: {enchantments: {thorns: 2}}}},\
+	equipment: {head: {id: "iron_axe", components: {custom_name: {text: "消防斧", color: "#FF0000", bold: true, italic: false}, lore: [[{text: "可以將", color: "gray", italic: false}, {translate: "block.minecraft.packed_ice", color: "#7CA5F4"}, "完整的挖下來"], [{text: "不需要", color: "gray", italic: false}, {translate: "enchantment.minecraft.silk_touch"}]], custom_model_data: {colors: [16711680]}, custom_data: {weapon: "red_axe"}}}, chest: {id: "iron_chestplate", components: {enchantments: {thorns: 2}}}},\
 	drop_chances: {chest: 0.5F},\
 	CustomNameVisible: true,\
 	Tags: ["air_trader"]\
