@@ -1,4 +1,4 @@
-execute at @s run summon cow ~ ~5 ~ {DeathLootTable: "airdrop:give_cow_back", CustomName: [{text: "舞春風", color: "#A700B4"}, {text: "還我牛", color: "#885808"}]}
+execute at @s run summon cow ~ ~5 ~ {DeathLootTable: "airdrop:give_cow_back", CustomName: [{text: "舞春風", color: "#A700B4"}, {text: "還我牛", color: "#885808"}], equipment: {head: {id: "iron_axe", components: {custom_name: {text: "消防斧", color: "#FF0000", bold: true, italic: false}, lore: [[{text: "可以將", color: "gray", italic: false}, {translate: "block.minecraft.packed_ice", color: "#7CA5F4"}, "完整的挖下來"], [{text: "不需要", color: "gray", italic: false}, {translate: "enchantment.minecraft.silk_touch"}]], custom_model_data: {colors: [16711680]}, custom_data: {weapon: "red_axe"}}}}}
 title @a title ""
 title @a subtitle [{text: "幸運得主是 ", bold: true}, {selector: "@s"}]
 tellraw @a ["<", {text: "隨機事件", color: "red"}, "> 幸運得主是 ", {selector: "@s", bold: true}]
