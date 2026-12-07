@@ -1,0 +1,2 @@
+place template airdrop:red_axe
+execute as @a if score @s air_uuid = #chicken air_uuid_match run tellraw @a ["<", {text: "空投廣播", color: "aqua"}, "> ", {selector: "@s", bold: true}, {text: " 召喚了 ", color: "gray"}, {text: "斧頭造型的殺手", color: "#FF0000", bold: true}]
