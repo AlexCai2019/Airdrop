@@ -1,0 +1,31 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key":
+	{
+		"#": "minecraft:stick",
+		"X": "#minecraft:diamond_tool_materials"
+	},
+	"pattern":
+	[
+		"XX",
+		"X#",
+		" #"
+	],
+	"result":
+	{
+		"id": "minecraft:diamond_axe",
+		"components":
+		{
+			"minecraft:custom_name":
+			{
+				"translate": "item.minecraft.diamond_axe",
+				"color": "#FF0000",
+				"bold": true,
+				"italic": false
+			},
+			"minecraft:custom_data": {"weapon": "red_axe"},
+			"minecraft:custom_model_data": {"colors": [16711680]}
+		}
+	}
+}

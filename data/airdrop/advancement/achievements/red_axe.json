@@ -27,7 +27,7 @@
 				"items":
 				[
 					{
-						"items": "minecraft:iron_axe",
+						"items": "#minecraft:axes",
 						"predicates":
 						{
 							"minecraft:custom_data": {"weapon": "red_axe"}
